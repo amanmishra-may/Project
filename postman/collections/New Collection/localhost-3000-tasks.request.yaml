@@ -1,0 +1,9 @@
+$kind: http-request
+name: localhost:3000/tasks
+description: ""
+url: localhost:3000/notes
+method: POST
+body:
+  type: json
+  content: "{\r\n    \r\n}"
+order: 1000
